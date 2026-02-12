@@ -1,0 +1,14 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AStreamReader_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2025_002E2_003Fresharper_002Dhost_003FSourcesCache_003F6a802af2346a87e430fb66291f320aa22871259d47c2bc928a59f14b42aa34_003FStreamReader_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=87d3f610_002D7dfb_002D49fa_002Da843_002D2c0ee381e0f4/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="ProcessCsvAsync_WithValidFile_ShouldSaveAndReturnResult #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;xUnit::C1A4E300-5B9E-4111-B172-E2948FA11952::net9.0::ApplicationTests.CsvServiceTests.ProcessCsvAsync_WithValidFile_ShouldSaveAndReturnResult&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=ea145c9b_002D8187_002D443e_002D9988_002D8ede4f73ab08/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="ProcessCsvAsync_WithValidFile_ShouldSaveAndReturnResult" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;xUnit::C1A4E300-5B9E-4111-B172-E2948FA11952::net9.0::ApplicationTests.CsvServiceTests.ProcessCsvAsync_WithValidFile_ShouldSaveAndReturnResult&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::C1A4E300-5B9E-4111-B172-E2948FA11952::net9.0::ApplicationTests.CsvServiceTests.ProcessCsvAsync_WithEmptyFile_ShouldReturnValidationFailure&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::C1A4E300-5B9E-4111-B172-E2948FA11952::net9.0::ApplicationTests.CsvServiceTests.ProcessCsvAsync_WithNotValidFile_ShouldSaveAndReturnResult&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

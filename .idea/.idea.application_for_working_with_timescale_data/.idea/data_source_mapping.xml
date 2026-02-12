@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/562ec950-bbf9-40c8-bdac-bb13643537e8/console.sql" value="562ec950-bbf9-40c8-bdac-bb13643537e8" />
+    <file url="file://$PROJECT_DIR$/src/presentation/TestTask.Presentation/Program.cs" value="562ec950-bbf9-40c8-bdac-bb13643537e8" />
+  </component>
+</project>

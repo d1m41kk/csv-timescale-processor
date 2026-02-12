@@ -1,0 +1,17 @@
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\bin\Debug\net9.0\TestTask.Application.deps.json
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\bin\Debug\net9.0\TestTask.Application.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\bin\Debug\net9.0\TestTask.Application.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\bin\Debug\net9.0\TestTask.Application.Abstractions.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\bin\Debug\net9.0\TestTask.Application.Models.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\bin\Debug\net9.0\TestTask.Application.Abstractions.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\bin\Debug\net9.0\TestTask.Application.Models.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\TestTask.Application.csproj.AssemblyReference.cache
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\TestTask.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\TestTask.Application.AssemblyInfoInputs.cache
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\TestTask.Application.AssemblyInfo.cs
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\TestTask.Application.csproj.CoreCompileInputs.cache
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\TestTask.52EE827F.Up2Date
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\TestTask.Application.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\refint\TestTask.Application.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\TestTask.Application.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application\obj\Debug\net9.0\ref\TestTask.Application.dll

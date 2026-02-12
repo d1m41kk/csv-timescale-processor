@@ -1,0 +1,15 @@
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\bin\Debug\net9.0\TestTask.Application.Abstractions.deps.json
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\bin\Debug\net9.0\TestTask.Application.Abstractions.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\bin\Debug\net9.0\TestTask.Application.Abstractions.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\bin\Debug\net9.0\TestTask.Application.Models.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\bin\Debug\net9.0\TestTask.Application.Models.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\TestTask.Application.Abstractions.csproj.AssemblyReference.cache
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\TestTask.Application.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\TestTask.Application.Abstractions.AssemblyInfoInputs.cache
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\TestTask.Application.Abstractions.AssemblyInfo.cs
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\TestTask.Application.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\TestTask.3700E93F.Up2Date
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\TestTask.Application.Abstractions.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\refint\TestTask.Application.Abstractions.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\TestTask.Application.Abstractions.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Abstractions\obj\Debug\net9.0\ref\TestTask.Application.Abstractions.dll

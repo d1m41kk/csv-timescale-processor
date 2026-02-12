@@ -1,0 +1,11 @@
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\bin\Debug\net9.0\TestTask.Application.Models.deps.json
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\bin\Debug\net9.0\TestTask.Application.Models.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\bin\Debug\net9.0\TestTask.Application.Models.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\obj\Debug\net9.0\TestTask.Application.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\obj\Debug\net9.0\TestTask.Application.Models.AssemblyInfoInputs.cache
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\obj\Debug\net9.0\TestTask.Application.Models.AssemblyInfo.cs
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\obj\Debug\net9.0\TestTask.Application.Models.csproj.CoreCompileInputs.cache
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\obj\Debug\net9.0\TestTask.Application.Models.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\obj\Debug\net9.0\refint\TestTask.Application.Models.dll
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\obj\Debug\net9.0\TestTask.Application.Models.pdb
+C:\Users\d_sku\RiderProjects\application_for_working_with_timescale_data\src\application\TestTask.Application.Models\obj\Debug\net9.0\ref\TestTask.Application.Models.dll
